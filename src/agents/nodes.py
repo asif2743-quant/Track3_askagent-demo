@@ -297,8 +297,9 @@ def _safe_call_tool(tool_fn, args: dict, max_removals: int = 5) -> dict:
     }
 
 def _extract_tool_args(question: str, tool_name: str) -> dict:
-    """Ask the LLM to extract tool arguments, filter to valid fields, and
-    apply heuristic fill-ins for common gaps."""
+    """Ask the LLM to extract tool arguments, then apply robust heuristics
+    so the tool is always called with complete args even if the fast LLM
+    fails (rate limit, timeout, empty response)."""
     try:
         llm = get_fast_llm(max_tokens=400)
         prompt = TOOL_EXTRACT_PROMPT.substitute(question=question)
@@ -313,19 +314,14 @@ def _extract_tool_args(question: str, tool_name: str) -> dict:
     q = question.lower()
 
     if tool_name == "fee_calculator":
-        # --- IDP OVERRIDE (must run BEFORE service inference) ---
-        # If the query mentions an International Driving Permit, force
-        # service='idp' regardless of what the LLM inferred. The IDP tool
-        # takes no province and uses `years` (not `validity_years`); without
-        # this override the LLM's 'driving_license' guess causes the tool to
-        # error with 'Please specify province'.
+        # --- IDP OVERRIDE (must run before service inference) ---
         q_has_idp = ("idp" in q) or ("international driving permit" in q)
         if q_has_idp:
             args["service"] = "idp"
             args.pop("province", None)
             args.pop("licence_type", None)
 
-        # --- Service inference (only when not already set) ---
+        # --- Service inference ---
         if "service" not in args:
             if "passport" in q:
                 args["service"] = "passport"
@@ -343,26 +339,70 @@ def _extract_tool_args(question: str, tool_name: str) -> dict:
             elif "punjab" in q:
                 args["province"] = "punjab"
 
-        # --- Vehicle inference (generic) ---
+        # --- Vehicle inference ---
         if "vehicle" not in args:
             for v in ("motorcycle", "car", "rickshaw", "ltv", "htv", "tractor"):
                 if v in q:
                     args["vehicle"] = v
                     break
 
-        # --- Passport validity inference (5 or 10 years) ---
-        if "validity_years" not in args and args.get("service") == "passport":
-            m = re.search(r"\b(\d+)[\s\-]?(?:year|yr)", q)
-            if m:
-                v = int(m.group(1))
-                if v in (5, 10):
-                    args["validity_years"] = v
+        # --- PASSENGER-SPECIFIC: always fill pages + validity + processing ---
+        # Even if the LLM returned nothing, we can extract these from the query.
+        if args.get("service") == "passport":
+            if "pages" not in args:
+                m_pages = re.search(r"\b(36|72)[\s\-]?pages?\b", q)
+                if m_pages:
+                    args["pages"] = int(m_pages.group(1))
+            if "validity_years" not in args:
+                m_years = re.search(r"\b(\d+)[\s\-]?(?:year|yr)", q)
+                if m_years and int(m_years.group(1)) in (5, 10):
+                    args["validity_years"] = int(m_years.group(1))
+            if "processing" not in args:
+                if "urgent" in q:
+                    args["processing"] = "urgent"
+                elif "normal" in q or "regular" in q or "standard" in q:
+                    args["processing"] = "normal"
 
-        # --- Driving-licence: "N-year [permanent] car/vehicle licence" ---
-        # Implies permanent licence, not learner permit. Matches car,
-        # motorcycle, rickshaw, LTV, HTV. Forces licence_type='permanent'
-        # so the tool looks up the correct schedule (Rs 1,980 for 1-year
-        # Punjab car; Rs 2,780 for 5-year motorcycle; etc.).
+        # --- CNIC extraction: card_type, service_type, speed ---
+        if args.get("service") == "cnic":
+            if "card_type" not in args:
+                if "smart" in q or "smart nic" in q:
+                    args["card_type"] = "smart_nic"
+                elif "standard" in q or "cnic" in q:
+                    args["card_type"] = "standard_cnic"
+            if "service_type" not in args:
+                if "first" in q or "new" in q:
+                    args["service_type"] = "first"
+                elif "duplicate" in q or "lost" in q:
+                    args["service_type"] = "duplicate"
+                elif "modif" in q:
+                    args["service_type"] = "modification"
+                else:
+                    args["service_type"] = "renewal"
+            if "speed" not in args:
+                if "urgent" in q:
+                    args["speed"] = "urgent"
+                elif "executive" in q:
+                    args["speed"] = "executive"
+                elif "normal" in q or "regular" in q:
+                    args["speed"] = "normal"
+
+        # --- NICOP extraction: zone, speed ---
+        if args.get("service") == "nicop":
+            if "zone" not in args:
+                if "zone a" in q or "zone-a" in q:
+                    args["zone"] = "zone_a"
+                elif "zone b" in q or "zone-b" in q:
+                    args["zone"] = "zone_b"
+            if "speed" not in args:
+                if "urgent" in q:
+                    args["speed"] = "urgent"
+                elif "executive" in q:
+                    args["speed"] = "executive"
+                elif "normal" in q or "regular" in q:
+                    args["speed"] = "normal"
+
+        # --- Driving-licence "N-year [permanent] car/vehicle licence" ---
         svc_norm = args.get("service")
         if svc_norm in ("driving_license", "driving_licence", "driving license",
                         "driving licence", "dl", "licence", "license"):
@@ -380,9 +420,8 @@ def _extract_tool_args(question: str, tool_name: str) -> dict:
             elif "permanent" in q and "licence_type" not in args:
                 args["licence_type"] = "permanent"
 
-        # --- IDP: vehicle + years (runs even when LLM set wrong service) ---
+        # --- IDP: vehicle + years ---
         if args.get("service") == "idp":
-            # Normalise vehicle alias
             if "vehicle" in args:
                 veh_raw = str(args["vehicle"]).lower()
                 if veh_raw in ("motorcycle", "motorbike", "bike"):
@@ -399,15 +438,12 @@ def _extract_tool_args(question: str, tool_name: str) -> dict:
                             else v_raw
                         )
                         break
-            # Convert validity_years -> years if LLM used wrong key
             if "years" not in args and "validity_years" in args:
                 args["years"] = args.pop("validity_years")
-            # Fallback: parse "N year(s)" from the raw query
             if "years" not in args:
                 m_years = re.search(r"\b(\d+)\s*(?:year|yr)s?\b", q)
                 if m_years:
                     args["years"] = int(m_years.group(1))
-            # Drop fields the IDP tool will reject
             for f in ("province", "licence_type", "validity_years"):
                 args.pop(f, None)
 
@@ -539,10 +575,27 @@ def answer_node(state: AgentState) -> dict:
     if is_refusal(answer) and route == "tool" and tool_result and tool_result.get("ok"):
         tname = tool_result.get("tool", "")
         if tname == "fee_calculator":
-            amt = tool_result.get("total")
             cur = tool_result.get("currency", "PKR")
+            amt = tool_result.get("total")
             if amt is not None:
                 answer = f"{cur} {amt:,} [1]"
+            elif tool_result.get("type") == "price_list":
+                # Tool returned a price list — args were partial.
+                # Answer with the options so the user gets *something* useful.
+                opts = tool_result.get("options", [])
+                if opts:
+                    lines = []
+                    for o in opts[:6]:
+                        label = o.get("item") or (
+                            f"pages={o.get('pages')} years={o.get('validity_years')} {o.get('processing')}"
+                            if "pages" in o else
+                            f"{o.get('speed', '')} {o.get('service_type', '')}".strip()
+                        )
+                        amount = o.get("fee_pkr") or o.get("fee_usd") or o.get("amount")
+                        if amount is not None:
+                            lines.append(f"{label}: {cur} {amount:,}")
+                    if lines:
+                        answer = "The fee depends on the options — here is the price list [1]:\n\n" + "\n".join(f"- {l}" for l in lines)
         elif tname == "processing_date_calculator":
             comp = tool_result.get("completion_date")
             if comp:

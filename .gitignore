@@ -1,10 +1,8 @@
 .venv/
-.env
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-vectorstore/faiss_index/*.faiss
-vectorstore/faiss_index/*.json
-outputs/logs/*.log
+.env
+outputs/logs/
 .DS_Store
 Thumbs.db

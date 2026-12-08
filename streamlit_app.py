@@ -111,6 +111,18 @@ if st.button("Ask AskAgent", type="primary") and question.strip():
                     unsafe_allow_html=True,
                 )
 
+    with st.expander("Debug (route, tool, sources)"):
+        st.json({
+            "route": route,
+            "tool_name": state.get("tool_name"),
+            "tool_args": state.get("tool_args"),
+            "tool_result": state.get("tool_result"),
+            "num_sources": len(sources),
+            "source_doc_ids": [s.get("doc_id") for s in sources],
+            "is_refusal": is_ref,
+            "answer_length": len(answer),
+        })
+
 st.divider()
 st.caption(
     "AskAgent is a research prototype. Always verify fees and deadlines on the "
