@@ -1,0 +1,122 @@
+[
+  {
+    "i": 1,
+    "system": "v1_naive",
+    "qid": "Q001",
+    "type": "answerable",
+    "my_score": 1,
+    "judge_score": 1,
+    "my_note": "",
+    "judge_reason": "The model answer gives an incorrect fee (5,000) whereas the reference states the correct fee is 9,000.",
+    "exact_match": true,
+    "within_1": true
+  },
+  {
+    "i": 2,
+    "system": "v1_naive",
+    "qid": "Q008",
+    "type": "answerable",
+    "my_score": 3,
+    "judge_score": 5,
+    "my_note": "",
+    "judge_reason": "The model answer correctly describes updating the CNIC address at a NADRA centre, lists required proof of residence, and matches the reference solution while providing additional accurate details.",
+    "exact_match": false,
+    "within_1": false
+  },
+  {
+    "i": 3,
+    "system": "v1_naive",
+    "qid": "Q002",
+    "type": "answerable",
+    "my_score": 3,
+    "judge_score": 2,
+    "my_note": "",
+    "judge_reason": "Includes the core documents (old passport, CNIC, fee receipt) but adds unnecessary items (photos, proof of residence) and omits the NICOP alternative, deviating from the reference answer.",
+    "exact_match": false,
+    "within_1": true
+  },
+  {
+    "i": 4,
+    "system": "v2_stage5",
+    "qid": "Q003",
+    "type": "answerable",
+    "my_score": 5,
+    "judge_score": 5,
+    "my_note": "",
+    "judge_reason": "Model answer matches reference exactly, providing the same duration and citation.",
+    "exact_match": true,
+    "within_1": true
+  },
+  {
+    "i": 5,
+    "system": "v2_stage5",
+    "qid": "Q013",
+    "type": "answerable",
+    "my_score": 3,
+    "judge_score": 3,
+    "my_note": "",
+    "judge_reason": "Model includes the base fee correctly but omits the additional Rs\u202f480 courier delivery charge mentioned in the reference.",
+    "exact_match": true,
+    "within_1": true
+  },
+  {
+    "i": 6,
+    "system": "v2_stage5",
+    "qid": "Q019",
+    "type": "tool",
+    "my_score": 5,
+    "judge_score": 5,
+    "my_note": "",
+    "judge_reason": "The model answer correctly states the fee as Rs\u202f40,500, matching the reference answer.",
+    "exact_match": true,
+    "within_1": true
+  },
+  {
+    "i": 7,
+    "system": "v3_crag",
+    "qid": "Q004",
+    "type": "answerable",
+    "my_score": 4,
+    "judge_score": 5,
+    "my_note": "",
+    "judge_reason": "The model answer correctly describes both SMS and online tracking methods, matching the reference answer and providing accurate additional details.",
+    "exact_match": false,
+    "within_1": true
+  },
+  {
+    "i": 8,
+    "system": "v3_crag",
+    "qid": "Q018",
+    "type": "answerable",
+    "my_score": 2,
+    "judge_score": 3,
+    "my_note": "",
+    "judge_reason": "The model answer captures some key points like income threshold and ATL requirement, but omits several specific criteria from the reference (e.g., NTN, immovable property, vehicle over 1000cc, foreign",
+    "exact_match": false,
+    "within_1": true
+  },
+  {
+    "i": 9,
+    "system": "v3_crag",
+    "qid": "Q020",
+    "type": "tool",
+    "my_score": 5,
+    "judge_score": 5,
+    "my_note": "",
+    "judge_reason": "The model answer correctly states the fee as Rs\u202f22,500, matching the reference answer.",
+    "exact_match": true,
+    "within_1": true
+  },
+  {
+    "i": 10,
+    "system": "v3_crag",
+    "qid": "Q005",
+    "type": "answerable",
+    "my_score": 4,
+    "judge_score": 4,
+    "my_note": "",
+    "judge_reason": "Includes all required documents from reference and adds a correct extra (payment receipt); otherwise aligns with reference answer.",
+    "exact_match": true,
+    "within_1": true
+  }
+]

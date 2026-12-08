@@ -1,0 +1,37 @@
+doc_id,category,title,source_url,published_date,file_path,word_count
+PASS-001,passport,"Pakistan e-Passport Fee Schedule 2026: Pages, Validity and Processing Categories",https://gopunjab.pk/passport-fee-pakistan/,2026-10-15,data/raw/passport/PASS-001.md,444
+PASS-002,passport,Documents Required for a Pakistani Passport: Adults and Minors in 2026,https://dgip.gov.pk/,2026-10-08,data/raw/passport/PASS-002.md,452
+PASS-003,passport,How to Apply for a Pakistani e-Passport: Step-by-Step Process 2026,https://dgip.gov.pk/,2026-10-08,data/raw/passport/PASS-003.md,451
+PASS-004,passport,Pakistan Passport Processing Times 2026: Normal and Urgent Categories Explained,https://dgip.gov.pk/,2026-10-15,data/raw/passport/PASS-004.md,455
+PASS-005,passport,How to Track a Pakistani Passport Application: SMS 9988 and Online Portal,https://tracking.dgip.gov.pk/,2026-10-08,data/raw/passport/PASS-005.md,459
+PASS-006,passport,"Passport for Minors in Pakistan: B-Form, Parental CNICs and Presence Rules",https://dgip.gov.pk/,2026-10-08,data/raw/passport/PASS-006.md,472
+PASS-007,passport,Online Passport Renewal in Pakistan: Eligibility Rules on the DGIP Portal,https://onlinemrp.dgip.gov.pk/,2026-10-15,data/raw/passport/PASS-007.md,463
+PASS-008,passport,"Cashless Passport Fee Payment in Pakistan: PSID, 1Bill and QR Channels",https://dgip.gov.pk/,2026-07-01,data/raw/passport/PASS-008.md,471
+PASS-009,passport,"Photographs, Biometrics and Common Mistakes in Passport Applications 2026",https://dgip.gov.pk/,2026-10-08,data/raw/passport/PASS-009.md,453
+CNIC-001,cnic,NADRA CNIC Fees and Processing Timelines in Pakistan: September 2026 Schedule,https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-001.md,455
+CNIC-002,cnic,"Documents Required for CNIC Renewal, Modification and Reprint at NADRA",https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-002.md,463
+CNIC-003,cnic,PakID App: Complete NADRA Services Available on Your Mobile Phone,https://id.nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-003.md,453
+CNIC-004,cnic,Changing Your CNIC Address in Pakistan: Temporary and Permanent Options,https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-004.md,446
+CNIC-005,cnic,Lost CNIC in Pakistan: Duplicate Process and SIM Card Safety Steps,https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-005.md,470
+CNIC-006,cnic,First CNIC at 18: Free Standard Card and In-Person Biometrics Requirement,https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-006.md,444
+CNIC-007,cnic,NICOP Fees 2026: Zone A and Zone B Categories for Overseas Pakistanis,https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-007.md,453
+CNIC-008,cnic,NICOP Application Guide: Required Documents and Step-by-Step Process,https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-008.md,439
+CNIC-009,cnic,"NADRA Services Overview: CNIC, NICOP, Family Registration and Helpline 1777",https://nadra.gov.pk/,2026-09-01,data/raw/cnic/CNIC-009.md,451
+DL-001,driving_license,Punjab Learner Driving Permit 2026: Rs 500 Fee and Dastak Online Process,https://dastak.punjab.gov.pk/,2026-10-08,data/raw/driving_license/DL-001.md,447
+DL-002,driving_license,Documents Required for a Punjab Learner Driving Permit: Medical Rules,https://dlims.punjab.gov.pk/,2026-10-08,data/raw/driving_license/DL-002.md,448
+DL-003,driving_license,"Punjab Permanent Driving Licence Fees 2026: Car, Motorcycle and Courier",https://dlims.punjab.gov.pk/,2026-10-08,data/raw/driving_license/DL-003.md,438
+DL-004,driving_license,The 42-Day Rule: From Learner Permit to Permanent Driving Licence in Punjab,https://dlims.punjab.gov.pk/,2026-10-08,data/raw/driving_license/DL-004.md,452
+DL-005,driving_license,"The Punjab Driving Test Explained: Manoeuvres, Scoring and Retakes",https://dlims.punjab.gov.pk/,2026-10-08,data/raw/driving_license/DL-005.md,440
+DL-006,driving_license,Sindh Driving Licence Fees 2026: DLS Branch Charges and Process,https://www.brecorder.com/,2026-10-08,data/raw/driving_license/DL-006.md,450
+DL-007,driving_license,International Driving Permit from Punjab 2026: Fees and One-Year Validity,https://dlims.punjab.gov.pk/,2026-10-08,data/raw/driving_license/DL-007.md,457
+DL-008,driving_license,Renewing or Replacing a Punjab Driving Licence: Process and Delivery,https://dlims.punjab.gov.pk/,2026-10-08,data/raw/driving_license/DL-008.md,456
+DL-009,driving_license,Driving Licence Verification and e-Licence Download on DLIMS Punjab,https://dlims.punjab.gov.pk/verify,2026-10-08,data/raw/driving_license/DL-009.md,464
+TAX-001,tax,Tax Year 2026 Return Deadline in Pakistan: 31 October 2026 Extension,https://www.fbr.gov.pk/,2026-10-15,data/raw/tax/TAX-001.md,458
+TAX-002,tax,Documents Salaried Individuals Need for Filing Tax Year 2026 Returns,https://iris.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-002.md,461
+TAX-003,tax,Filing Tax Year 2026: Documents for Business Individuals and AOPs,https://www.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-003.md,454
+TAX-004,tax,Overseas Pakistanis and Tax Year 2026: Residency and Filing Records,https://iris.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-004.md,456
+TAX-005,tax,FBR IRIS Registration: Getting an NTN for Tax Year 2026 Filing,https://iris.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-005.md,462
+TAX-006,tax,Section 182 Late-Filing Penalty for Tax Year 2026: Rates and Reductions,https://www.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-006.md,442
+TAX-007,tax,Section 182A ATL Surcharge under the Finance Act 2026: Rates and Waiver,https://www.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-007.md,463
+TAX-008,tax,Who Must File a Tax Year 2026 Return in Pakistan,https://iris.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-008.md,452
+TAX-009,tax,Step-by-Step Guide to Filing Your Tax Year 2026 Return on IRIS,https://iris.fbr.gov.pk/,2026-07-01,data/raw/tax/TAX-009.md,442

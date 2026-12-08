@@ -1,0 +1,306 @@
+{
+  "summary": {
+    "stage": 6,
+    "timestamp": "2026-12-07T15:21:25+00:00",
+    "model": "openai/gpt-oss-120b",
+    "crag_threshold": 0.5,
+    "crag_max_corrections": 1,
+    "crag_top_k": 6,
+    "total": 9,
+    "v2_passed": 9,
+    "v3_passed": 9,
+    "corrections_fired": 1,
+    "corrected_cases": [
+      9
+    ],
+    "avg_best_score": 0.656,
+    "regression": false,
+    "wall_time_s": 319.2,
+    "graph": {
+      "mmd": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\graphs\\langgraph_crag.mmd",
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\graphs\\langgraph_crag.png",
+      "png_ok": true
+    }
+  },
+  "results": [
+    {
+      "index": 1,
+      "query": "What is the fee for a 36-page, 5-year e-passport on normal service?",
+      "expected_routes": [
+        "both",
+        "retrieval",
+        "tool"
+      ],
+      "expected_keyword": "9000",
+      "v2_route": "retrieval",
+      "v2_passed": true,
+      "v2_answer": "The normal\u2011service fee for a 36\u2011page, 5\u2011year e\u2011passport is Rs\u202f9,000[1][5].",
+      "v2_cited_ranks": [
+        1,
+        5
+      ],
+      "v2_duration_s": 7.68,
+      "v2_is_refusal": false,
+      "v3_route": "retrieval",
+      "v3_passed": true,
+      "v3_answer": "The normal\u2011service fee for a 36\u2011page, 5\u2011year e\u2011passport is Rs\u202f9,000[1][5].",
+      "v3_cited_ranks": [
+        1,
+        5
+      ],
+      "v3_duration_s": 11.39,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 1.0,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 2,
+      "query": "How much is the fee for a 72-page, 10-year e-passport with urgent processing?",
+      "expected_routes": [
+        "both",
+        "retrieval",
+        "tool"
+      ],
+      "expected_keyword": "40500",
+      "v2_route": "retrieval",
+      "v2_passed": true,
+      "v2_answer": "The fee for a 72\u2011page, 10\u2011year e\u2011passport with urgent processing is Rs\u202f40,500[1][3].",
+      "v2_cited_ranks": [
+        1,
+        3
+      ],
+      "v2_duration_s": 4.65,
+      "v2_is_refusal": false,
+      "v3_route": "retrieval",
+      "v3_passed": true,
+      "v3_answer": "The urgent\u2011processing fee for a 72\u2011page e\u2011passport with ten\u2011year validity is Rs\u202f40,500[1][3].",
+      "v3_cited_ranks": [
+        1,
+        3
+      ],
+      "v3_duration_s": 21.62,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 1.0,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 3,
+      "query": "If I apply for an e-passport on 2026-11-16 with normal processing, when will it be ready?",
+      "expected_routes": [
+        "tool"
+      ],
+      "expected_keyword": "['2026-12', 'december 2026', 'dec 2026']",
+      "v2_route": "tool",
+      "v2_passed": true,
+      "v2_answer": "The e\u2011passport will be ready on 15\u202fDecember\u202f2026\u202f[1].",
+      "v2_cited_ranks": [
+        1
+      ],
+      "v2_duration_s": 5.4,
+      "v2_is_refusal": false,
+      "v3_route": "tool",
+      "v3_passed": true,
+      "v3_answer": "The e\u2011passport will be ready on\u202f2026\u201112\u201115, which is 21 working days after the application date of\u202f2026\u201111\u201116 [1].",
+      "v3_cited_ranks": [
+        1
+      ],
+      "v3_duration_s": 8.09,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 0.0,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 4,
+      "query": "What documents do I need for a Punjab learner permit, and what is the total fee for a 1-year car licence?",
+      "expected_routes": [
+        "both"
+      ],
+      "expected_keyword": "('medical', ['1980', '1830', '1350'])",
+      "v2_route": "both",
+      "v2_passed": true,
+      "v2_answer": "The required documents for a Punjab learner driving permit are:\n\n- A copy of the Computerised National Identity Card (CNIC)  \n- Recent passport\u2011size photographs as specified on the application form  \n- The prescribed medical certificate issued by a registered medical practitioner or government hospital  \n- The Rs\u202f500 category fee\u202f[5]\n\nThe total cost for a one\u2011year permanent car licence in Punjab is Rs\u202f1,980, which includes the driving test fee, the licence fee and the courier charge\u202f[4][6]",
+      "v2_cited_ranks": [
+        4,
+        5,
+        6
+      ],
+      "v2_duration_s": 21.6,
+      "v2_is_refusal": false,
+      "v3_route": "both",
+      "v3_passed": true,
+      "v3_answer": "The required documents for a Punjab learner driving permit are:\n\n- A copy of the Computerised National Identity Card (CNIC)  \n- Recent passport\u2011size photographs as specified on the application form  \n- The prescribed medical certificate issued by a registered medical practitioner or government hospital  \n- The Rs\u202f500 category fee\u202f[5]\n\nThe total cost for a one\u2011year permanent car licence in Punjab is Rs\u202f1,980, which includes the driving test fee, the licence fee and the courier charge\u202f[4][6]",
+      "v3_cited_ranks": [
+        4,
+        5,
+        6
+      ],
+      "v3_duration_s": 28.03,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 0.6,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 5,
+      "query": "What is the weather in Lahore today?",
+      "expected_routes": [
+        "out_of_scope"
+      ],
+      "expected_keyword": "None",
+      "v2_route": "out_of_scope",
+      "v2_passed": true,
+      "v2_answer": "This question is outside my scope. I can help with Pakistani citizen services: passports, CNIC/NADRA, driving licences, and FBR tax filing. Please ask about one of those topics.",
+      "v2_cited_ranks": [],
+      "v2_duration_s": 1.83,
+      "v2_is_refusal": true,
+      "v3_route": "out_of_scope",
+      "v3_passed": true,
+      "v3_answer": "This question is outside my scope. I can help with Pakistani citizen services: passports, CNIC/NADRA, driving licences, and FBR tax filing. Please ask about one of those topics.",
+      "v3_cited_ranks": [],
+      "v3_duration_s": 1.38,
+      "v3_is_refusal": true,
+      "v3_crag_best_score": 0.0,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 6,
+      "query": "What is the deadline for filing income tax return for Tax Year 2026?",
+      "expected_routes": [
+        "both",
+        "retrieval"
+      ],
+      "expected_keyword": "31 october",
+      "v2_route": "retrieval",
+      "v2_passed": true,
+      "v2_answer": "The deadline for filing the income\u2011tax return for Tax Year\u202f2026 is\u202f31\u202fOctober\u202f2026[4].",
+      "v2_cited_ranks": [
+        4
+      ],
+      "v2_duration_s": 13.8,
+      "v2_is_refusal": false,
+      "v3_route": "retrieval",
+      "v3_passed": true,
+      "v3_answer": "The deadline for filing the income\u2011tax return for Tax Year\u202f2026 is\u202f31\u202fOctober\u202f2026\u202f[4].",
+      "v3_cited_ranks": [
+        4
+      ],
+      "v3_duration_s": 21.74,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 1.0,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 7,
+      "query": "What is the fee for a first standard CNIC in Pakistan?",
+      "expected_routes": [
+        "both",
+        "retrieval",
+        "tool"
+      ],
+      "expected_keyword": "['free of charge', 'no charge', 'zero fee', 'free']",
+      "v2_route": "retrieval",
+      "v2_passed": true,
+      "v2_answer": "The first standard CNIC (issued at age\u202f18 in the normal tier) is free of charge[3][4].",
+      "v2_cited_ranks": [
+        3,
+        4
+      ],
+      "v2_duration_s": 23.13,
+      "v2_is_refusal": false,
+      "v3_route": "retrieval",
+      "v3_passed": true,
+      "v3_answer": "The first standard CNIC (issued at age\u202f18 in the normal tier) is free of charge[3][4].",
+      "v3_cited_ranks": [
+        3,
+        4
+      ],
+      "v3_duration_s": 22.77,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 1.0,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 8,
+      "query": "Can I renew an expired passport online, and what is the 12-month rule?",
+      "expected_routes": [
+        "both",
+        "retrieval"
+      ],
+      "expected_keyword": "12 month",
+      "v2_route": "retrieval",
+      "v2_passed": true,
+      "v2_answer": "You cannot renew a passport that has already expired through the online system; the portal only accepts renewals when the existing passport is still valid and will expire within the next\u202f12\u202fmonths\u202f[1][2].  \n\n**The 12\u2011month rule** \u2013 The online renewal service is limited to applicants whose current passport\u2019s expiry date is no more than one year away. If the passport is already expired or its expiry is more than 12\u202fmonths in the future, the application is blocked on the portal and the applicant must go to a passport office in person\u202f[1][2].",
+      "v2_cited_ranks": [
+        1,
+        2
+      ],
+      "v2_duration_s": 20.07,
+      "v2_is_refusal": false,
+      "v3_route": "both",
+      "v3_passed": true,
+      "v3_answer": "You cannot renew a passport that has already expired through the online system; the portal only accepts renewals when the existing passport is still valid and will expire within the next\u202f12\u202fmonths\u202f[1][2].  \n\n**12\u2011month rule:**\u202fThe online renewal service is available only if the passport\u2019s expiry date is\u202f\u2264\u202f12\u202fmonths from the date you submit the renewal request. If the passport has expired beyond that window (or still has many years left), the application is blocked before any fee is generated and you must apply in person at a passport office\u202f[1][2].",
+      "v3_cited_ranks": [
+        1,
+        2
+      ],
+      "v3_duration_s": 24.5,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 0.9,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 0,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    },
+    {
+      "index": 9,
+      "query": "Can I use my Pakistani driving licence to drive in Europe?",
+      "expected_routes": [
+        "both",
+        "retrieval"
+      ],
+      "expected_keyword": "['international driving permit', 'idp', '1949']",
+      "v2_route": "retrieval",
+      "v2_passed": true,
+      "v2_answer": "A Pakistani licence by itself is not sufficient for driving in most European countries; you must also carry an International Driving Permit (IDP) that translates your licence under the 1949 Geneva Convention on Road Traffic, and the IDP must be used together with your valid Pakistani licence[1].",
+      "v2_cited_ranks": [
+        1
+      ],
+      "v2_duration_s": 24.42,
+      "v2_is_refusal": false,
+      "v3_route": "retrieval",
+      "v3_passed": true,
+      "v3_answer": "A Pakistani driving licence by itself is not sufficient for driving in European countries; you must also carry an International Driving Permit (IDP) that translates your licence under the 1949 Geneva Convention, and the name on the IDP must match your passport for verification by rental companies and traffic authorities abroad[1][2].",
+      "v3_cited_ranks": [
+        1,
+        2
+      ],
+      "v3_duration_s": 27.5,
+      "v3_is_refusal": false,
+      "v3_crag_best_score": 0.4,
+      "v3_crag_action": "accept",
+      "v3_crag_corrections": 1,
+      "v3_retries": 0,
+      "v3_verifier_supported": true
+    }
+  ]
+}

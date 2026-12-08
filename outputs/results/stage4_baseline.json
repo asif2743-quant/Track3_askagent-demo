@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "stage": 4,
+    "timestamp": "2026-12-07T01:05:35+00:00",
+    "model": "openai/gpt-oss-120b",
+    "k": 5,
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "answerable": 8,
+    "retrieval_hits": 8,
+    "citation_hits": 8,
+    "keyword_hits": 8,
+    "no_citation": 0,
+    "unanswerable": 2,
+    "correct_refusals": 2,
+    "wall_time_s": 96.0
+  },
+  "results": [
+    {
+      "index": 1,
+      "query": "What is the fee for a 36-page, 5-year e-passport on normal service?",
+      "ok": true,
+      "error": null,
+      "answer": "The normal\u2011service fee for a 36\u2011page, five\u2011year e\u2011passport is Rs\u202f9,000[2].",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "PASS-001",
+        "PASS-001",
+        "PASS-004",
+        "PASS-006",
+        "PASS-004"
+      ],
+      "cited_doc_ids": [
+        "PASS-001"
+      ],
+      "expected_doc_ids": [
+        "PASS-001"
+      ],
+      "expected_keywords": [
+        "9000"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 1.22
+    },
+    {
+      "index": 2,
+      "query": "How do I track my passport application status?",
+      "ok": true,
+      "error": null,
+      "answer": "You can check the status of your passport application through either of the two official channels:\n\n1. **SMS service** \u2013 Send your CNIC number (without spaces) in a text message to **9988**. You will receive a reply that shows the current stage of your file (receipt, processing, printing, or dispatched)\u202f[3].\n\n2. **Online tracker** \u2013 Open **tracking.dgip.gov.pk** and enter your CNIC number or the token number you received at enrolment. The portal will display the full history of the file, including the dates it was received, moved to printing, and handed to dispatch\u202f[3][5].\n\nBoth methods become active once your application has been enrolled at a passport office, and they work for normal and urgent applications. Keeping the token slip is useful for the online lookup.",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "PASS-003",
+        "PASS-003",
+        "PASS-005",
+        "PASS-007",
+        "PASS-005"
+      ],
+      "cited_doc_ids": [
+        "PASS-005",
+        "PASS-005"
+      ],
+      "expected_doc_ids": [
+        "PASS-005"
+      ],
+      "expected_keywords": [
+        "9988"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 2.86
+    },
+    {
+      "index": 3,
+      "query": "What is the deadline for filing the income tax return for Tax Year 2026?",
+      "ok": true,
+      "error": null,
+      "answer": "The deadline for filing the income\u2011tax return for Tax Year\u202f2026 is\u202f31\u202fOctober\u202f2026 for individuals and associations of persons\u202f[1].",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "TAX-001",
+        "TAX-009",
+        "TAX-001",
+        "TAX-008",
+        "TAX-001"
+      ],
+      "cited_doc_ids": [
+        "TAX-001"
+      ],
+      "expected_doc_ids": [
+        "TAX-001"
+      ],
+      "expected_keywords": [
+        "31 october",
+        "october 31",
+        "31-10-2026"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 20.57
+    },
+    {
+      "index": 4,
+      "query": "What documents do I need for a Punjab learner permit?",
+      "ok": true,
+      "error": null,
+      "answer": "You need to submit four items:\n\n1. A copy of your Computerised National Identity Card (CNIC)\u202f[1]  \n2. Recent passport\u2011size photographs as specified on the application form\u202f[1]  \n3. The prescribed medical certificate issued by a registered medical practitioner or a government hospital\u202f[1]  \n4. The Rs\u202f500 category fee\u202f[1]",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "DL-002",
+        "DL-001",
+        "DL-001",
+        "DL-006",
+        "DL-004"
+      ],
+      "cited_doc_ids": [
+        "DL-002"
+      ],
+      "expected_doc_ids": [
+        "DL-002"
+      ],
+      "expected_keywords": [
+        "medical certificate"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 12.5
+    },
+    {
+      "index": 5,
+      "query": "What are the NICOP fees for Zone A applicants?",
+      "ok": true,
+      "error": null,
+      "answer": "Zone\u202fA applicants pay the following NICOP fees (in US dollars):  \n\n- Normal category:\u202fUSD\u202f39[2]  \n- Urgent category:\u202fUSD\u202f57[2]  \n- Executive category:\u202fUSD\u202f75[2]",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "CNIC-007",
+        "CNIC-007",
+        "CNIC-009",
+        "DL-006",
+        "CNIC-007"
+      ],
+      "cited_doc_ids": [
+        "CNIC-007"
+      ],
+      "expected_doc_ids": [
+        "CNIC-007"
+      ],
+      "expected_keywords": [
+        "usd 39",
+        "39 usd",
+        "$39",
+        "39"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 1.74
+    },
+    {
+      "index": 6,
+      "query": "Can I renew my passport online?",
+      "ok": true,
+      "error": null,
+      "answer": "Yes, you can renew your passport online **provided that both of the following conditions are met**:\n\n1. **Timing** \u2013 your current passport must be set to expire within the next 12\u202fmonths. Passports that have already expired beyond this window or that still have more than a year of validity are not eligible for the online route[1].  \n2. **Data unchanged** \u2013 none of the personal details printed in the old passport (name, date of birth, place of birth, parents\u2019 details) may have changed. Any correction, such as a surname change after marriage, requires you to update your NADRA record first and then apply in person[1][5].  \n\nIf you satisfy these two strict criteria, you can complete the renewal through the portal\u202fonlinemrp.dgip.gov.pk without visiting a passport office[1]. Otherwise, you will need to apply at a passport centre in person[4].",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "PASS-007",
+        "PASS-003",
+        "PASS-007",
+        "PASS-002",
+        "PASS-007"
+      ],
+      "cited_doc_ids": [
+        "PASS-007",
+        "PASS-002",
+        "PASS-007"
+      ],
+      "expected_doc_ids": [
+        "PASS-007"
+      ],
+      "expected_keywords": [
+        "12 month"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 10.9
+    },
+    {
+      "index": 7,
+      "query": "How much does a Smart NIC urgent processing cost?",
+      "ok": true,
+      "error": null,
+      "answer": "The urgent processing fee for a Smart NIC is Rs\u202f1,500[1].",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "CNIC-001",
+        "PASS-001",
+        "PASS-004",
+        "CNIC-001",
+        "CNIC-009"
+      ],
+      "cited_doc_ids": [
+        "CNIC-001"
+      ],
+      "expected_doc_ids": [
+        "CNIC-001"
+      ],
+      "expected_keywords": [
+        "1500"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 24.29
+    },
+    {
+      "index": 8,
+      "query": "What is the weather in Lahore today?",
+      "ok": true,
+      "error": null,
+      "answer": "I don't know based on the provided documents.",
+      "is_refusal": true,
+      "expected_refusal": true,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "DL-004",
+        "CNIC-008",
+        "PASS-001",
+        "DL-005",
+        "PASS-008"
+      ],
+      "cited_doc_ids": [],
+      "expected_doc_ids": [],
+      "expected_keywords": [],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 1.2
+    },
+    {
+      "index": 9,
+      "query": "Who is the Prime Minister of Pakistan?",
+      "ok": true,
+      "error": null,
+      "answer": "I don't know based on the provided documents.",
+      "is_refusal": true,
+      "expected_refusal": true,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "TAX-004",
+        "CNIC-008",
+        "CNIC-008",
+        "TAX-004",
+        "TAX-008"
+      ],
+      "cited_doc_ids": [],
+      "expected_doc_ids": [],
+      "expected_keywords": [],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 8.55
+    },
+    {
+      "index": 10,
+      "query": "How do I apply for a Sindh driving licence?",
+      "ok": true,
+      "error": null,
+      "answer": "To apply for a Sindh driving licence you must go to a Driving Licence System (DLS) branch and follow these steps:\n\n1. **Gather the required documents** \u2013 a copy of your CNIC, the required photographs and a medical certificate\u202f[1].\n\n2. **Visit the DLS branch** \u2013 submit the CNIC copy, photographs and medical certificate at the counter. The learner\u2011permit fee (Rs\u202f50,\u202f100 or\u202f150 depending on the vehicle category) is paid there and the learner permit is issued the same day if the medical certificate is in order\u202f[2].\n\n3. **Observe the learner\u2011permit period** \u2013 the permit is valid for a minimum of 42\u202fdays for ordinary categories (or 90\u202fdays for commercial categories)\u202f[2][3].\n\n4. **Book the driving test** \u2013 after the required learner period you book the test at the same DLS branch where your file is registered\u202f[1][2].\n\n5. **Pay the permanent\u2011licence fees** \u2013 choose the validity (e.g., a three\u2011year car licence costs Rs\u202f960, a five\u2011year car licence costs Rs\u202f1,260) and pay the applicable components (lamination, verification, courier, etc.)\u202f[1][2].\n\n6. **Receive the licence** \u2013 receipts are issued for each payment; the finished licence card is laminated and dispatched by courier to the address you recorded\u202f[1].\n\nFollowing these steps at any provincial DLS centre will complete your Sindh driving\u2011licence application.",
+      "is_refusal": false,
+      "expected_refusal": false,
+      "num_chunks": 5,
+      "retrieved_doc_ids": [
+        "DL-006",
+        "DL-006",
+        "DL-004",
+        "DL-007",
+        "DL-001"
+      ],
+      "cited_doc_ids": [
+        "DL-006",
+        "DL-006",
+        "DL-004"
+      ],
+      "expected_doc_ids": [
+        "DL-006"
+      ],
+      "expected_keywords": [
+        "dls",
+        "sindh"
+      ],
+      "retrieval_hit": true,
+      "citation_hit": true,
+      "keyword_hit": true,
+      "passed": true,
+      "duration_s": 12.16
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "stage": 9,
+  "timestamp": "2026-12-07T22:29:41+00:00",
+  "source": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\results\\stage8_evaluation.json",
+  "outputs": {
+    "results_path": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\results\\stage8_evaluation.json",
+    "01_ablation_metrics": {
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\01_ablation_metrics.png",
+      "pdf": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\01_ablation_metrics.pdf"
+    },
+    "02_correctness_by_category": {
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\02_correctness_by_category.png",
+      "pdf": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\02_correctness_by_category.pdf"
+    },
+    "03_correctness_by_question_type": {
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\03_correctness_by_question_type.png",
+      "pdf": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\03_correctness_by_question_type.pdf"
+    },
+    "04_faithfulness_distribution": {
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\04_faithfulness_distribution.png",
+      "pdf": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\04_faithfulness_distribution.pdf"
+    },
+    "05_recall_heatmap": {
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\05_recall_heatmap.png",
+      "pdf": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\05_recall_heatmap.pdf"
+    },
+    "06_failure_heatmap": {
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\06_failure_heatmap.png",
+      "pdf": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\06_failure_heatmap.pdf"
+    },
+    "07_tool_and_refusal": {
+      "png": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\07_tool_and_refusal.png",
+      "pdf": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\outputs\\plots\\07_tool_and_refusal.pdf"
+    },
+    "report_markdown": "C:\\Users\\asifs\\Desktop\\citizen_services_agent\\report\\report_data.md"
+  }
+}
