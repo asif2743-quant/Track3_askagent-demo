@@ -29,8 +29,8 @@ passports, CNIC/NADRA, driving licences, and FBR tax filing.
 
 ## Models
 
-- Generation: `llama-3.3-70b-versatile` (Groq, 128K context, tool calling)
-- Fast tasks: `llama-3.1-8b-instant`
+- Generation: `openai/gpt-oss-120b` (Groq, 128K context, tool calling)
+- Fast tasks: `openai/gpt-oss-20b`
 - Embeddings: `all-MiniLM-L6-v2` (384-dim, local)
 
 ## Rules followed
